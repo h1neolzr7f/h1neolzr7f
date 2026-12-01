@@ -13,21 +13,21 @@
 
 | 项目 | 解决的问题 | 技术 | 结果 |
 | --- | --- | --- | --- |
-| **[dsh-edge-orchestrator](https://github.com/h1neolzr7f/dsh-edge-orchestrator)** | 跨手机、PC 与服务器的 AI Agent 难以稳定协同与续传产物 | Go · Dart / Flutter · Node.js | V1 运行时与 DSH 接入包：动态配对审批、可续传产物、隔离补丁执行、8 个 Cordis 工具，配完整端到端验证与 CI |
-| **[grokbot-lite](https://github.com/h1neolzr7f/grokbot-lite)** | 官方 Grok Bot 远程执行程序在**无图形界面的 Linux 服务器**上无法运行 | Bash · systemd · Electron fuses | 后台内存约 **190 MB**（桌面版约 740 MB），1–2 GB VPS 可用；`curl \| bash` 一键安装、体检与还原命令；**58 个** bats 测试 |
-| **[Manga-NAI-GPT](https://github.com/h1neolzr7f/Manga-NAI-GPT)** | 从一段故事到成品漫画要分镜、作画、嵌字多道工序 | JavaScript · OCR · SAM2 · LaMa · 图像生成 API | 故事自动分镜、出图、嵌字成整章；OCR、去字、抠图在本机 CPU 运行；已迭代到 **v1.6**，配 CI 与 Windows 检查 |
-| **[GalleryEdge 边缘图阁](https://github.com/h1neolzr7f/GalleryEdge)** | 个人维护图库时，部署、入库、备份、回滚门槛高 | Python · TypeScript · SQLite / Turso · Cloudflare Workers | 图形化运维面板，主要操作点按钮完成；内置合规边界（只收可再分发许可）；有 CI 与[在线预览](https://galleryedge-staging.nai-index.workers.dev) |
-| **[Nai 学长工作室](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade)** | AI 绘图素材、提示词和批量任务分散，难以管理 | FastAPI · React · TypeScript | 本地图库检索、参数快照、批量任务与后处理集成在一个界面；**v1.5** Windows 一键包，附 SHA-256 校验 |
-| **[dingzhen-notebook 错题本](https://github.com/h1neolzr7f/dingzhen-notebook)** | 刷题截图堆积，整理错题耗时 | Python · PySide6 · PaddleOCR · SQLite · Android | 导入、OCR、人工校对、复习、组卷全流程，桌面端加 Android 采集端；带合成数据回归样例 |
-| **[apk-reverse](https://github.com/h1neolzr7f/apk-reverse)** | Android APK 逆向分析与脚本工具缺乏统一契约与自动化检查 | Python · Frida · ADB | 模块化逆向工具与技能集，内置路径/脱敏/契约自检与 **778+** 项自动化测试 |
-| **[smart-site-safety](https://github.com/h1neolzr7f/smart-site-safety)** | 工地安全巡检依赖人工 | YOLO · OpenCV · Streamlit | 安全帽检测加 17 个关键点姿态告警，支持批量推理与 CSV / Excel 导出 |
+| **[dsh-edge-orchestrator](https://github.com/h1neolzr7f/dsh-edge-orchestrator)** | 跨手机、PC 与服务器的 AI Agent 难以稳定协同与续传产物 | Go · Dart / Flutter · Node.js · Docker | V1 运行时与 3 节点 TLS Docker 编排：动态配对、可续传产物、协议 Schema 校验（38 defs）、实测 10-node DAG **34.3k ops/s** & TLS p50 **0.65ms** |
+| **[grokbot-lite](https://github.com/h1neolzr7f/grokbot-lite)** | 官方 Grok Bot 远程执行程序在**无图形界面的 Linux 服务器**上无法运行 | Bash · systemd · Electron fuses | 后台内存约 **190 MB**（桌面版约 740 MB），1–2 GB VPS 可用；一键安装/体检/还原；**69 个** Bats 测试（含 16 MiB 单字节翻转还原压测）与可复现基准 |
+| **[apk-reverse](https://github.com/h1neolzr7f/apk-reverse)** | Android APK 逆向分析与脚本工具缺乏统一契约与自动化检查 | Python · Frida · ADB | 统一 18 脚本 CLI 契约，内置路径/脱敏/路由 4 大门禁与 **809 项**自动化测试（**0 xfail / 0 failed**） |
+| **[GalleryEdge 边缘图阁](https://github.com/h1neolzr7f/GalleryEdge)** | 个人维护图库时，部署、入库、备份、回滚门槛高 | Python · TypeScript · SQLite / Turso · Cloudflare Workers · Docker | 图形化运维面板 + 合规边界；**211 项** pytest 全绿；实测 FTS5+BM25 检索 **1,608 QPS**（p50 0.573ms）、入库 **9,703/s**，附[在线预览](https://galleryedge-staging.nai-index.workers.dev) |
+| **[Manga-NAI-GPT](https://github.com/h1neolzr7f/Manga-NAI-GPT)** | 从一段故事到成品漫画要分镜、作画、嵌字多道工序 | JavaScript · OCR · SAM2 · LaMa · Docker | 故事自动分镜、出图、嵌字成整章（v1.6+）；实测 CJK 禁则换行 **271k ops/s**、3 气泡避脸排布 **0.42ms/页**，配 CI 与容器化配置 |
+| **[Nai 学长工作室](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade)** | AI 绘图素材、提示词和批量任务分散，难以管理 | FastAPI · React · TypeScript · Docker | 本地图库检索、参数快照、批量任务与后处理一体工作台；**v1.5** 一键包 + 跨平台 Docker；实测标签规范化 **4.02M/s**、草稿读取 **19k/s** |
+| **[dingzhen-notebook 错题本](https://github.com/h1neolzr7f/dingzhen-notebook)** | 刷题截图堆积，整理错题耗时 | Python · PySide6 · PaddleOCR · SQLite · Android | 采集、OCR、校对、复习、组卷全流程（官方字段不可覆盖不变式）；实测 2,000 题校验 **37.4k/s**、答案解析 **772k/s** |
+| **[smart-site-safety](https://github.com/h1neolzr7f/smart-site-safety)** | 工地安全巡检依赖人工，规则逻辑与 UI 紧耦合 | Python · YOLO · OpenCV · Streamlit · Docker | 解耦零 Torch 依赖 `safety_engine/` 规则引擎（**13,267 poses/s**），内置 YOLO 标注审计 CLI、pytest 与容器部署 |
 
 ### 其他项目
 
-- **AI 与创作工具**：[yizi](https://github.com/h1neolzr7f/yizi)（漫画对白识别与中文回填）· [litang-baibaoxiang](https://github.com/h1neolzr7f/litang-baibaoxiang)（本地超分、自动打码与元数据清理）· [manga-nai-editor](https://github.com/h1neolzr7f/manga-nai-editor)（Manga-NAI-GPT 实验线）· [astrbot-plugin-nai5-mutsumi](https://github.com/h1neolzr7f/astrbot-plugin-nai5-mutsumi)（QQ 机器人 AstrBot 出图插件）· [NaiXueZhang-Phone](https://github.com/h1neolzr7f/NaiXueZhang-Phone)（Android 客户端）
-- **游戏、多媒体与实验**：[sakurayo-zombietide](https://github.com/h1neolzr7f/sakurayo-zombietide)（离线 Roguelite 射击，HTML5 Canvas，提供 Android 版）· [hakoniwa-requiem-mv](https://github.com/h1neolzr7f/hakoniwa-requiem-mv)（箱庭的镇魂曲 AI MV 制作工程）· [fuli-yingmeng-wip](https://github.com/h1neolzr7f/fuli-yingmeng-wip)（果蝇连接组打东方弹幕研究）
-- **公开资料与题库**：[guokao-real-exams-2022-2026](https://github.com/h1neolzr7f/guokao-real-exams-2022-2026)（2022–2026 国考 15 卷行测 + 15 套申论汇编与核验报告）· [guokao-exam-bank](https://github.com/h1neolzr7f/guokao-exam-bank)（国考行测按题型 6 大模块去重题库）
-- **课程工程**：[campus-sport](https://github.com/h1neolzr7f/campus-sport)（Spring Boot + Vue 3 体育馆预约）· [student-manager](https://github.com/h1neolzr7f/student-manager)（Java Swing + JDBC）· [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio)（作品集索引，含 STM32 智能鱼缸）
+- **AI 与创作工具**：[yizi](https://github.com/h1neolzr7f/yizi)（漫画对白识别与中文回填，**68 项** pytest、832×1216 整页管线 **314 ms/页**）· [litang-baibaoxiang](https://github.com/h1neolzr7f/litang-baibaoxiang)（本地超分、打码与跨平台无头 PNG 元数据清理 CLI，**513.5 MiB/s** / 43 项单测）· [manga-nai-editor](https://github.com/h1neolzr7f/manga-nai-editor)（Manga-NAI-GPT 实验线）· [astrbot-plugin-nai5-mutsumi](https://github.com/h1neolzr7f/astrbot-plugin-nai5-mutsumi)（QQ 机器人 AstrBot 出图插件，**33 项**含并发配额单测）· [NaiXueZhang-Phone](https://github.com/h1neolzr7f/NaiXueZhang-Phone)（Android 客户端）
+- **游戏、多媒体与实验**：[sakurayo-zombietide](https://github.com/h1neolzr7f/sakurayo-zombietide)（离线 Roguelite 射击，HTML5 Canvas + Android，5 道离线 QA 门禁 + 零 Playwright Node VM 单测）· [hakoniwa-requiem-mv](https://github.com/h1neolzr7f/hakoniwa-requiem-mv)（箱庭的镇魂曲 AI MV 制作工程，含 49 镜头/42 行逐字歌词一致性校验 CLI）· [fuli-yingmeng-wip](https://github.com/h1neolzr7f/fuli-yingmeng-wip)（果蝇连接组打东方弹幕仿真，600 神经元闭环 **2,343 FPS** + 安全单测）
+- **公开资料与题库 CLI**：[guokao-real-exams-2022-2026](https://github.com/h1neolzr7f/guokao-real-exams-2022-2026)（2022–2026 国考 15 卷行测 + 15 套申论汇编，内置零依赖检索/核验 CLI）· [guokao-exam-bank](https://github.com/h1neolzr7f/guokao-exam-bank)（1,197 题按模块去重题库，内置零依赖统计/检索/组卷导出 CLI）
+- **课程工程**：[campus-sport](https://github.com/h1neolzr7f/campus-sport)（Spring Boot + Vue 3 体育馆预约，全栈 MySQL 8 Docker Compose + **278 个**自动提取 REST 接口文档 + MyBatis 校验）· [student-manager](https://github.com/h1neolzr7f/student-manager)（Java 仓储/服务分层、零库 `--demo` 模式、防注入 CSV 导出与 15 项单测）· [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio)（作品集索引，含 STM32 智能鱼缸）
 
 完整仓库关系与版本线见 [仓库地图](docs/repositories.md)。
 
