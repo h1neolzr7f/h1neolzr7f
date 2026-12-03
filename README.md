@@ -6,7 +6,7 @@
 - **方向**：AI 应用落地（图像生成 / OCR / CV / 多设备 Agent 编排）、Linux 服务轻量化、Lean 4 形式化数学笔记
 - **常用**：Python · Lean 4 · Go · JavaScript / TypeScript · Java · Shell · FastAPI · React · Vue · Spring Boot · SQLite / MySQL · Cloudflare Workers
 - **习惯**：每个项目都尽量配使用文档、发布包与校验、自动化测试，并把测过和没测过的情况写清楚
-- **学术标识**：ORCID [0009-0004-8721-354X](https://orcid.org/0009-0004-8721-354X) · 形式化数学索引站 [h1neolzr7f.github.io/litang-academic-club](https://h1neolzr7f.github.io/litang-academic-club/)
+- **学术标识**：ORCID [0009-0004-8721-354X](https://orcid.org/0009-0004-8721-354X) · Zenodo 合集 [litang-academic-club](https://zenodo.org/communities/litang-academic-club/) · 索引站 [h1neolzr7f.github.io/litang-academic-club](https://h1neolzr7f.github.io/litang-academic-club/)
 
 ---
 
