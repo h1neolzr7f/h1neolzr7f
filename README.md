@@ -1,11 +1,12 @@
-### 你好，我是 h1neolzr7f 👋
+### 你好，我是 h1neolzr7f（litangking） 👋
 
-**全栈 / AI 应用开发**：把 AI 能力做成普通人能直接用的本地工具，从后端、桌面与 Web 前端，到 Linux 部署和一键安装包。
-<br><sub>Full-stack & applied-AI developer — I turn AI models into local-first tools that ship with one-click installers, tests and docs.</sub>
+**全栈 / AI 应用开发 · Lean 4 形式化数学笔记**：平时主要做本地优先的 AI 工具与 Linux 服务部署，业余和「理塘学术俱乐部」几位朋友一起用 Lean 4 整理一些公开数学问题的形式化证明与复核脚本。
+<br><sub>Full-stack & applied-AI developer — building local-first tools, and writing Lean 4 formalization notes with Litang Academic Club.</sub>
 
-- **方向**：AI 应用落地（图像生成 / OCR / CV / 多设备 Agent 编排）、Linux 服务部署与轻量化、开发者与逆向工具
-- **常用**：Python · Go · JavaScript / TypeScript · Java · Shell · FastAPI · React · Vue · Spring Boot · SQLite / MySQL · Cloudflare Workers
-- **习惯**：每个项目都配使用文档、发布包与校验、自动化测试，并把测过和没测过的情况写清楚
+- **方向**：AI 应用落地（图像生成 / OCR / CV / 多设备 Agent 编排）、Linux 服务轻量化、Lean 4 形式化数学笔记
+- **常用**：Python · Lean 4 · Go · JavaScript / TypeScript · Java · Shell · FastAPI · React · Vue · Spring Boot · SQLite / MySQL · Cloudflare Workers
+- **习惯**：每个项目都尽量配使用文档、发布包与校验、自动化测试，并把测过和没测过的情况写清楚
+- **学术标识**：ORCID [0009-0004-8721-354X](https://orcid.org/0009-0004-8721-354X) · 形式化数学索引站 [h1neolzr7f.github.io/litang-academic-club](https://h1neolzr7f.github.io/litang-academic-club/)
 
 ---
 
@@ -21,6 +22,21 @@
 | **[Nai 学长工作室](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade)** | AI 绘图素材、提示词和批量任务分散，难以管理 | FastAPI · React · TypeScript · Docker | 本地图库检索、参数快照、批量任务与后处理一体工作台；**v1.5** 一键包 + 跨平台 Docker；实测标签规范化 **4.02M/s**、草稿读取 **19k/s** |
 | **[dingzhen-notebook 错题本](https://github.com/h1neolzr7f/dingzhen-notebook)** | 刷题截图堆积，整理错题耗时 | Python · PySide6 · PaddleOCR · SQLite · Android | 采集、OCR、校对、复习、组卷全流程（官方字段不可覆盖不变式）；实测 2,000 题校验 **37.4k/s**、答案解析 **772k/s** |
 | **[smart-site-safety](https://github.com/h1neolzr7f/smart-site-safety)** | 工地安全巡检依赖人工，规则逻辑与 UI 紧耦合 | Python · YOLO · OpenCV · Streamlit · Docker | 解耦零 Torch 依赖 `safety_engine/` 规则引擎（**13,267 poses/s**），内置 YOLO 标注审计 CLI、pytest 与容器部署 |
+
+### 形式化数学笔记（Lean 4）
+
+和「[理塘学术俱乐部](https://github.com/h1neolzr7f/litang-academic-club)」几位朋友一起，业余尝试把 MathOverflow 与 OEIS 中部分公开或尚未形式化的问题整理成 **Lean 4 + Mathlib** 证明或反例（无 `sorry` / 自定义 `axiom` / `native_decide`），并附纯 Python 标准库复核脚本与文字说明归档在 Zenodo。目前共整理 37 篇预印本（尚未经过传统期刊同行评审，欢迎提 Issue 交流指正），完整目录与 BibTeX 见 **[在线索引页](https://h1neolzr7f.github.io/litang-academic-club/)**。
+
+部分代表条目：
+
+| 题号 | 类型 | 内容简述 | Zenodo DOI | 仓库 |
+| :--- | :-: | :--- | :--- | :--- |
+| `mo-514640` | 证明 | 确定四维六进制汉明图 $H(4,6)$ 的精确度量维数为 10 | [10.5281/zenodo.24770116](https://zenodo.org/records/24770116) | [hamming-h46-metric-dimension](https://github.com/h1neolzr7f/hamming-h46-metric-dimension) |
+| `oeis-a035319` | 证明 | 迭代 Chapuy 双射证明单顶点单面有向地图计数公式 $(4n-1)!!/(2n+1)$ | [10.5281/zenodo.24771374](https://zenodo.org/records/24771374) | [one-face-orientable-maps-harer-zagier](https://github.com/h1neolzr7f/one-face-orientable-maps-harer-zagier) |
+| `mo-375886` | 证明 | $1/\zeta(s)$ 的 Aitken 型有限差分序列收敛性与实部 $1/2$ 证明 | [10.5281/zenodo.24770165](https://zenodo.org/records/24770165) | [riemann-zeta-aitken-limit](https://github.com/h1neolzr7f/riemann-zeta-aitken-limit) |
+| `mo-110769` | 证明 | 排列型一致性哈希（平衡桶排列）负载偏差与有限桶障碍 | [10.5281/zenodo.24770129](https://zenodo.org/records/24770129) | [balanced-bucket-permutations](https://github.com/h1neolzr7f/balanced-bucket-permutations) |
+| `mo-474314` | 反例 | 构造 48 顶点、最小度 7、色数为 6 的直线 1-平面图反例 | [10.5281/zenodo.24770135](https://zenodo.org/records/24770135) | [five-colorable-1-planar-graphs](https://github.com/h1neolzr7f/five-colorable-1-planar-graphs) |
+| `mo-430056` | 证明 | 2-球面开圆盘并补集的初等 Jordan 曲线分离准则 | [10.5281/zenodo.24770666](https://zenodo.org/records/24770666) | [sphere-disk-complement-jordan](https://github.com/h1neolzr7f/sphere-disk-complement-jordan) |
 
 ### 其他项目
 

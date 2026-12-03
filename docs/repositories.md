@@ -41,8 +41,17 @@
 | [NaiXueZhang-Studio-Dev](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Dev) | 历史开发快照；迁移到 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
 | [pixiv-nai-gallery-public](https://github.com/h1neolzr7f/pixiv-nai-gallery-public) | 早期公开快照；迁移到 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
 
+## 形式化数学笔记与预印本（Lean 4）
+
+与「理塘学术俱乐部（Litang Academic Club）」共同整理的 37 篇 Lean 4 形式化数学预印本采用「一题一仓」结构（每仓包含 Lean 4 源码、纯标准库 Python 复核脚本、一手查新报告、LaTeX 源码与 Zenodo 永久 DOI），全部归口汇总在总索引仓中，此处不逐一展开：
+
+| 仓库 | 说明 |
+| --- | --- |
+| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | 37 篇 Lean 4 形式化数学预印本总目录与 [GitHub Pages 在线检索页](https://h1neolzr7f.github.io/litang-academic-club/)（按学科分类，附全部 Zenodo DOI 与 BibTeX） |
+
 ## 索引仓库
 
+- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) 汇总 37 篇 Lean 4 形式化数学预印本与对应 Zenodo 归档。
 - [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio) 汇总代表项目和课程工程。
 - [h1neolzr7f](https://github.com/h1neolzr7f/h1neolzr7f) 是 GitHub 个人主页仓库。
 
