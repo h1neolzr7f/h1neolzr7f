@@ -23,20 +23,25 @@
 | **[dingzhen-notebook 错题本](https://github.com/h1neolzr7f/dingzhen-notebook)** | 刷题截图堆积，整理错题耗时 | Python · PySide6 · PaddleOCR · SQLite · Android | 采集、OCR、校对、复习、组卷全流程（官方字段不可覆盖不变式）；实测 2,000 题校验 **37.4k/s**、答案解析 **772k/s** |
 | **[smart-site-safety](https://github.com/h1neolzr7f/smart-site-safety)** | 工地安全巡检依赖人工，规则逻辑与 UI 紧耦合 | Python · YOLO · OpenCV · Streamlit · Docker | 解耦零 Torch 依赖 `safety_engine/` 规则引擎（**13,267 poses/s**），内置 YOLO 标注审计 CLI、pytest 与容器部署 |
 
-### 形式化数学笔记（Lean 4）
+### 形式化数学笔记（Lean 4.33.1 + Mathlib）
 
-和「[理塘学术俱乐部](https://github.com/h1neolzr7f/litang-academic-club)」几位朋友一起，业余尝试把 MathOverflow 与 OEIS 中部分公开或尚未形式化的问题整理成 **Lean 4 + Mathlib** 证明或反例（无 `sorry` / 自定义 `axiom` / `native_decide`），并附纯 Python 标准库复核脚本与文字说明归档在 Zenodo。目前共整理 37 篇预印本（尚未经过传统期刊同行评审，欢迎提 Issue 交流指正），完整目录与 BibTeX 见 **[在线索引页](https://h1neolzr7f.github.io/litang-academic-club/)**。
+和「[理塘学术俱乐部](https://github.com/h1neolzr7f/litang-academic-club)」几位朋友一起，围绕第三方公开基准库 [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) 中由外部贡献者预先冻结的 MathOverflow 与 OEIS 定理声明，整理了 **37 篇 Lean 4.33.1 + Mathlib 形式化证明与反例**（均无 `sorry` / `admit` / 自定义 `axiom` / `native_decide`，仅依赖标准公理，并附纯 Python 标准库复核脚本与 `DEVIATIONS.md` 声明审计，归档于 Zenodo，尚未经传统期刊同行评审）。
 
-部分代表条目：
+- **分层归档（拒绝良莠混装）**：**10 篇核心精选（Tier 1）** · 14 篇实质形式化（Tier 2）· 13 篇字面反例与技术笔记（Tier 3）
+- **100% 公网内核验证**：全部 **37 / 37 个仓库** 均在 GitHub Actions 独立 Ubuntu 算力上实机运行 Lean 4.33.1 内核编译与 `#print axioms` 检查；总目录 CI 同步校验 Zenodo DOI、SHA-256、上游第三方声明一致性与零依赖 Python 复核
+- **检索与 AI 审计直读入口**：[在线 SSR 索引页](https://h1neolzr7f.github.io/litang-academic-club/) · [llms.txt](https://h1neolzr7f.github.io/litang-academic-club/llms.txt) · [papers.json](https://h1neolzr7f.github.io/litang-academic-club/papers.json) · [总目录 CI](https://github.com/h1neolzr7f/litang-academic-club/actions/workflows/verify-catalog.yml)
 
-| 题号 | 类型 | 内容简述 | Zenodo DOI | 仓库 |
-| :--- | :-: | :--- | :--- | :--- |
-| `mo-514640` | 证明 | 确定四维六进制汉明图 $H(4,6)$ 的精确度量维数为 10 | [10.5281/zenodo.24770116](https://zenodo.org/records/24770116) | [hamming-h46-metric-dimension](https://github.com/h1neolzr7f/hamming-h46-metric-dimension) |
-| `oeis-a035319` | 证明 | 迭代 Chapuy 双射证明单顶点单面有向地图计数公式 $(4n-1)!!/(2n+1)$ | [10.5281/zenodo.24771374](https://zenodo.org/records/24771374) | [one-face-orientable-maps-harer-zagier](https://github.com/h1neolzr7f/one-face-orientable-maps-harer-zagier) |
-| `mo-375886` | 证明 | $1/\zeta(s)$ 的 Aitken 型有限差分序列收敛性与实部 $1/2$ 证明 | [10.5281/zenodo.24770165](https://zenodo.org/records/24770165) | [riemann-zeta-aitken-limit](https://github.com/h1neolzr7f/riemann-zeta-aitken-limit) |
-| `mo-110769` | 证明 | 排列型一致性哈希（平衡桶排列）负载偏差与有限桶障碍 | [10.5281/zenodo.24770129](https://zenodo.org/records/24770129) | [balanced-bucket-permutations](https://github.com/h1neolzr7f/balanced-bucket-permutations) |
-| `mo-474314` | 反例 | 构造 48 顶点、最小度 7、色数为 6 的直线 1-平面图反例 | [10.5281/zenodo.24770135](https://zenodo.org/records/24770135) | [five-colorable-1-planar-graphs](https://github.com/h1neolzr7f/five-colorable-1-planar-graphs) |
-| `mo-430056` | 证明 | 2-球面开圆盘并补集的初等 Jordan 曲线分离准则 | [10.5281/zenodo.24770666](https://zenodo.org/records/24770666) | [sphere-disk-complement-jordan](https://github.com/h1neolzr7f/sphere-disk-complement-jordan) |
+部分 Tier 1 核心精选（含实机 Lean 4 内核 CI 绿标与声明审计）：
+
+| 题号 | 类型 | 内容简述 | Lean 4 内核 CI | DOI / 仓库 / 审计 |
+| :--- | :-: | :--- | :-: | :--- |
+| `mo-514640` | 原创·证明 | 确定四维六进制汉明图 $H(4,6)$ 的精确度量维数为 10（3,720L，MO 未解） | [![Lean 4 CI](https://github.com/h1neolzr7f/hamming-h46-metric-dimension/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/hamming-h46-metric-dimension/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24770116) · [Repo](https://github.com/h1neolzr7f/hamming-h46-metric-dimension) · [DEVIATIONS](https://github.com/h1neolzr7f/hamming-h46-metric-dimension/blob/main/DEVIATIONS.md) |
+| `mo-474314` | 原创·反例 | 构造 48 顶点、最小度 7、色数为 6 的直线 1-平面图反例（1,422L，MO 未解） | [![Lean 4 CI](https://github.com/h1neolzr7f/five-colorable-1-planar-graphs/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/five-colorable-1-planar-graphs/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24770135) · [Repo](https://github.com/h1neolzr7f/five-colorable-1-planar-graphs) · [DEVIATIONS](https://github.com/h1neolzr7f/five-colorable-1-planar-graphs/blob/main/DEVIATIONS.md) |
+| `mo-497814` | 原创·证明 | 证明模 2 Steenrod 代数保长 Adem 展开尾指标单调性 $j_k \ge i_k$（1,807L，MO 未解） | [![Lean 4 CI](https://github.com/h1neolzr7f/steenrod-adem-tail-index/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/steenrod-adem-tail-index/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24770151) · [Repo](https://github.com/h1neolzr7f/steenrod-adem-tail-index) · [DEVIATIONS](https://github.com/h1neolzr7f/steenrod-adem-tail-index/blob/main/DEVIATIONS.md) |
+| `mo-499500` | 原创·反例 | 证明含幺环中迫使交换性的单变量一阶语句不存在最大元（549L，MO 11 赞未解） | [![Lean 4 CI](https://github.com/h1neolzr7f/ring-commutativity-one-variable-sentence/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/ring-commutativity-one-variable-sentence/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24772986) · [Repo](https://github.com/h1neolzr7f/ring-commutativity-one-variable-sentence) · [DEVIATIONS](https://github.com/h1neolzr7f/ring-commutativity-one-variable-sentence/blob/main/DEVIATIONS.md) |
+| `mo-156682` | 原创·证明 | 在有限单群 $\mathrm{SL}_5(\mathbb{F}_{17})$ 中实现 8 阶元非对称 7-共轭类融合模式（706L，MO 12 年未解） | [![Lean 4 CI](https://github.com/h1neolzr7f/cyclic-order8-fusion-pattern/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/cyclic-order8-fusion-pattern/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24772427) · [Repo](https://github.com/h1neolzr7f/cyclic-order8-fusion-pattern) · [DEVIATIONS](https://github.com/h1neolzr7f/cyclic-order8-fusion-pattern/blob/main/DEVIATIONS.md) |
+| `mo-375886` | 形式化·证明 | $1/\zeta(s)$ 的 Aitken 型有限差分序列收敛性与实部 $1/2$ 区间认证（5,234L） | [![Lean 4 CI](https://github.com/h1neolzr7f/riemann-zeta-aitken-limit/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/riemann-zeta-aitken-limit/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24770165) · [Repo](https://github.com/h1neolzr7f/riemann-zeta-aitken-limit) · [DEVIATIONS](https://github.com/h1neolzr7f/riemann-zeta-aitken-limit/blob/main/DEVIATIONS.md) |
+| `oeis-a035319` | 形式化·证明 | 迭代 Chapuy 3-轮换双射纯组合证明 Harer–Zagier 公式 $(4n-1)!!/(2n+1)$（3,344L） | [![Lean 4 CI](https://github.com/h1neolzr7f/one-face-orientable-maps-harer-zagier/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/one-face-orientable-maps-harer-zagier/actions/workflows/lean-verify.yml) | [DOI](https://zenodo.org/records/24771374) · [Repo](https://github.com/h1neolzr7f/one-face-orientable-maps-harer-zagier) · [DEVIATIONS](https://github.com/h1neolzr7f/one-face-orientable-maps-harer-zagier/blob/main/DEVIATIONS.md) |
 
 ### 其他项目
 
