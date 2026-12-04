@@ -44,10 +44,12 @@
 
 ---
 
-### 二、核心工程与本地优先 AI 代表作
+### 二、原创算法、形式化系统与本地优先 AI 代表作
 
-| 项目 | 解决的问题 | 技术栈 | 实测成果与最新版本 |
+| 项目 | 解决的问题 | 技术栈 | 实测成果与公网 CI 验证 |
 | --- | --- | --- | --- |
+| **[geovec-math-flow](https://github.com/h1neolzr7f/geovec-math-flow)** | 矢量图建模/生成受限于栅格像素、三角网格与高斯顶点加噪拓扑破坏 | PyTorch · WebGL2 · Lean 4.34.1 · Mathlib | **Cauchy–Poisson Varifold Flow (CPVF)** 原生矢量引擎：闭式双层/单层势能 + 端点涡旋消除 + SRVF 弹性商空间 + 零自交曲线缩短流 + 离散 Helmholtz–Hodge 分层（率失真 $\alpha\approx 1.27 >$ 小波 $0.68$）；**16 条 Lean 4.34.1 定理** + PyTorch 数学不变量双轨 CI [![CI](https://github.com/h1neolzr7f/geovec-math-flow/actions/workflows/ci.yml/badge.svg)](https://github.com/h1neolzr7f/geovec-math-flow/actions/workflows/ci.yml) |
+| **[verified-c99-kernels](https://github.com/h1neolzr7f/verified-c99-kernels)** | 底层 C99 位运算/几何热循环优化易藏溢出、边界与漏检 Bug | C99 · Lean 4.36.0 (纯核心零 Mathlib) · ASan/UBSan · Python | **34 条纯核心 Lean 4.36.0 全称等价定理** + **AST→C99 字节级生成一致性校验**（SWAR popcount **23.7×** / bitrev / 魔数除法 **4.8×** / CRC32 Slicing-by-4 **7.6×** / 快速倍增斐波那契 **289×** / Varint **2.7×** / 精确绕数 **8.1×** / 折线自交扫描线 / 64-bit 4-band SimHash 零漏检）；**614,536** 差分用例 + ASan/UBSan 全绿 [![CI](https://github.com/h1neolzr7f/verified-c99-kernels/actions/workflows/verify.yml/badge.svg)](https://github.com/h1neolzr7f/verified-c99-kernels/actions/workflows/verify.yml) |
 | **[grokbot-lite](https://github.com/h1neolzr7f/grokbot-lite)** | 官方 Grok Bot 无法在**无图形界面 Linux VPS** 上轻量常驻 | Bash · Node · systemd · Electron fuses | **v0.4.0 零 Electron 纯 Node 抽取（6.1–7.4 MB，磁盘 -98.6%）** + V8 双上限抗长跑调优（**~104 MB cgroup / 139 MB PSS**，原桌面版 ~740 MB）；运维三件套 + **78 项** Bats 测试 & ShellCheck CI |
 | **[dsh-edge-orchestrator](https://github.com/h1neolzr7f/dsh-edge-orchestrator)** | 跨手机、PC 与服务器的 AI Agent 难以稳定协同与续传产物 | Go · Dart / Flutter · Node.js · Docker | V1 运行时 + 3 节点 TLS Docker 编排：动态配对、可续传产物、协议 Schema 校验（38 defs），实测 10-node DAG **34.3k ops/s** & TLS p50 **0.65ms** |
 | **[GalleryEdge 边缘图阁](https://github.com/h1neolzr7f/GalleryEdge)** | 个人维护图库时，部署、入库、备份、回滚门槛高 | Python · TypeScript · SQLite / Turso · CF Workers · Docker | **v1.0.0** 图形化运维面板 + 合规边界；**211 项** pytest 全绿；实测 FTS5+BM25 检索 **1,608 QPS**（p50 0.573ms）、入库 **9,703/s**，附[在线预览](https://galleryedge-staging.nai-index.workers.dev) |
