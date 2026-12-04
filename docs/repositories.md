@@ -4,18 +4,19 @@
 
 ---
 
-## 一、形式化数学与数学物理（Lean 4 + Mathlib · 42 篇）
+## 一、形式化数学与数学物理（Lean 4 + Mathlib · 43 篇）
 
-所有 42 篇「一题一仓 / 一专题一仓」的 Lean 4 源码、预印本 PDF 与 Zenodo DOI 统一由总索引仓收口，此处按体系分层列出总入口与 5 篇双内核旗舰：
+所有 43 篇「一题一仓 / 一专题一仓」的 Lean 4 源码、预印本 PDF 与 Zenodo DOI 统一由总索引仓收口，此处按体系分层列出总入口与 6 篇双内核 + 公网 CI 旗舰：
 
 | 仓库 | 体系 / 版本 | 说明 |
 | --- | :-: | --- |
-| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | **总站（42 篇）** | 42 篇 Lean 4 形式化数学成果总目录、[GitHub Pages 在线检索页](https://h1neolzr7f.github.io/litang-academic-club/)、`llms.txt`、`papers.json` 与全量 CI（Zenodo 42/42） |
-| [quantum-mass-gap-locality-lean](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean) | Tier 0 双内核 | 5/5 无条件纯 Mathlib：任意图 Lieb–Robinson、无围道实高斯 Hastings 指数聚类、LSM、Affleck–Lieb、周期 AKLT 唯一性与指数聚类（7,370L） |
-| [haldane-aklt-spectral-gap-lean](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean) | Tier 0 双内核 | 无条件周期自旋-1 AKLT 一致谱间隙（≥1/6）、Knabe $m=3$、有限维 Trotter 空间转移正定性与 11.9× 锐化 Haldane 自举（5,624L） |
-| [hilbert-l1-lipschitz-extension-lean](https://github.com/h1neolzr7f/hilbert-l1-lipschitz-extension-lean) | Tier 0 双内核 | Ball (1992) Hilbert→$\ell_1/L_1$ 扩张显式常数 $9\sqrt{2}, 18$ 与任意测度空间连续 $L_1(\Omega,\mu)$ 非可逆 Markov cotype 2（4,050L） |
-| [lang-plaut-doubling-hilbert-lean](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean) | Tier 0 双内核 | 无微分 Lang–Plaut (2001) 反例：30.9× 锐化倍增常数 2,484 与无穷维实 Hilbert 空间紧致反例（3,853L） |
-| [l1-markov-cotype-two-lean](https://github.com/h1neolzr7f/l1-markov-cotype-two-lean) | Tier 0 双内核 | $\ell_1$ 度量 Markov cotype 2（35.7% 锐化 $C^2=1944/3888$，任意指标集与非可逆平稳链，4,768L） |
+| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | **总站（43 篇）** | 43 篇 Lean 4 形式化数学成果总目录、[GitHub Pages 在线检索页](https://h1neolzr7f.github.io/litang-academic-club/)、`llms.txt`、`papers.json` 与全量 CI（Zenodo 43/43） |
+| [sharp-ball-l1-cotype-lean](https://github.com/h1neolzr7f/sharp-ball-l1-cotype-lean) | Tier 0 双内核+CI | `v1.1.0` 9/9 纯 Mathlib：$\varphi_2$ 零正则性精确最优与唯一性（$K=8$）、Ball 扩张改进上界（$2\sqrt{2},\, 8\sqrt{2}/\pi$）、6× 锚点回收连续 $L_1$ Markov cotype 2（$C^2\le 32 / 52$，6,601L） |
+| [quantum-mass-gap-locality-lean](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean) | Tier 0 双内核+CI | 5/5 无条件纯 Mathlib：任意图 Lieb–Robinson、无围道实高斯 Hastings 指数聚类、LSM、Affleck–Lieb、周期 AKLT 唯一性与指数聚类（7,370L） |
+| [haldane-aklt-spectral-gap-lean](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean) | Tier 0 双内核+CI | 无条件周期自旋-1 AKLT 一致谱间隙（≥1/6）、Knabe $m=3$、有限维 Trotter 空间转移正定性与 11.9× 锐化 Haldane 自举（5,624L） |
+| [hilbert-l1-lipschitz-extension-lean](https://github.com/h1neolzr7f/hilbert-l1-lipschitz-extension-lean) | Tier 0 双内核+CI | Ball (1992) Hilbert→$\ell_1/L_1$ 扩张显式上界 $9\sqrt{2}, 18$ 与任意测度空间连续 $L_1(\Omega,\mu)$ 非可逆 Markov cotype 2（4,050L） |
+| [lang-plaut-doubling-hilbert-lean](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean) | Tier 0 双内核+CI | 无微分 Lang–Plaut (2001) 反例：30.9× 锐化倍增常数 2,484 与无穷维实 Hilbert 空间紧致反例（3,853L） |
+| [l1-markov-cotype-two-lean](https://github.com/h1neolzr7f/l1-markov-cotype-two-lean) | Tier 0 双内核+CI | $\ell_1$ 度量 Markov cotype 2（35.7% 锐化 $C^2=1944/3888$，任意指标集与非可逆平稳链，4,768L） |
 | 其余 37 篇 OMA 基准独立仓 | Tier 1–3 CI | 全部收录于 [litang-academic-club](https://h1neolzr7f.github.io/litang-academic-club/)，37/37 仓运行公网 Lean 4.33.1 内核 CI 与 `DEVIATIONS.md` 审计 |
 | [open-math-agents](https://github.com/h1neolzr7f/open-math-agents) | 上游 PR Fork | 保持活跃以支撑提交至 `lefttosolve2/open-math-agents` 的公开 PR 溯源 |
 
@@ -73,7 +74,7 @@
 
 ## 五、索引仓库
 
-- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) — 42 篇 Lean 4 形式化数学成果总站与 Zenodo 合集。
+- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) — 43 篇 Lean 4 形式化数学成果总站与 Zenodo 合集。
 - [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio) — 公开代表项目与课程工程索引（含 STM32 智能鱼缸）。
 - [h1neolzr7f](https://github.com/h1neolzr7f/h1neolzr7f) — GitHub 个人主页仓库。
 
