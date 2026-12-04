@@ -1,58 +1,71 @@
-# 公开仓库关系
+# 公开仓库地图（Repository Map）
 
-这里按用途整理公开仓库。多个仓库有时是同一项目的当前主线、稳定保留线、开发工作区或下载入口，不能按仓库数量理解成同样数量的独立产品。
+这里按用途与维护状态整理全部公开仓库。历史版本线、旧交接仓与纯上游收藏 Fork 均已统一标记为 `Archived`，避免与当前活跃主线混淆。
 
-## 当前工具与作品
+---
 
-| 项目 | 入口 | 仓库分工 |
+## 一、形式化数学与数学物理（Lean 4 + Mathlib · 42 篇）
+
+所有 42 篇「一题一仓 / 一专题一仓」的 Lean 4 源码、预印本 PDF 与 Zenodo DOI 统一由总索引仓收口，此处按体系分层列出总入口与 5 篇双内核旗舰：
+
+| 仓库 | 体系 / 版本 | 说明 |
+| --- | :-: | --- |
+| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | **总站（42 篇）** | 42 篇 Lean 4 形式化数学成果总目录、[GitHub Pages 在线检索页](https://h1neolzr7f.github.io/litang-academic-club/)、`llms.txt`、`papers.json` 与全量 CI（Zenodo 42/42） |
+| [quantum-mass-gap-locality-lean](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean) | Tier 0 双内核 | 5/5 无条件纯 Mathlib：任意图 Lieb–Robinson、无围道实高斯 Hastings 指数聚类、LSM、Affleck–Lieb、周期 AKLT 唯一性与指数聚类（7,370L） |
+| [haldane-aklt-spectral-gap-lean](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean) | Tier 0 双内核 | 无条件周期自旋-1 AKLT 一致谱间隙（≥1/6）、Knabe $m=3$、有限维 Trotter 空间转移正定性与 11.9× 锐化 Haldane 自举（5,624L） |
+| [hilbert-l1-lipschitz-extension-lean](https://github.com/h1neolzr7f/hilbert-l1-lipschitz-extension-lean) | Tier 0 双内核 | Ball (1992) Hilbert→$\ell_1/L_1$ 扩张显式常数 $9\sqrt{2}, 18$ 与任意测度空间连续 $L_1(\Omega,\mu)$ 非可逆 Markov cotype 2（4,050L） |
+| [lang-plaut-doubling-hilbert-lean](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean) | Tier 0 双内核 | 无微分 Lang–Plaut (2001) 反例：30.9× 锐化倍增常数 2,484 与无穷维实 Hilbert 空间紧致反例（3,853L） |
+| [l1-markov-cotype-two-lean](https://github.com/h1neolzr7f/l1-markov-cotype-two-lean) | Tier 0 双内核 | $\ell_1$ 度量 Markov cotype 2（35.7% 锐化 $C^2=1944/3888$，任意指标集与非可逆平稳链，4,768L） |
+| 其余 37 篇 OMA 基准独立仓 | Tier 1–3 CI | 全部收录于 [litang-academic-club](https://h1neolzr7f.github.io/litang-academic-club/)，37/37 仓运行公网 Lean 4.33.1 内核 CI 与 `DEVIATIONS.md` 审计 |
+| [open-math-agents](https://github.com/h1neolzr7f/open-math-agents) | 上游 PR Fork | 保持活跃以支撑提交至 `lefttosolve2/open-math-agents` 的公开 PR 溯源 |
+
+---
+
+## 二、当前活跃工具与工程主线
+
+| 项目 | 入口 | 仓库分工与最新状态 |
 | --- | --- | --- |
-| DSH Edge Orchestrator | [源码与验证报告](https://github.com/h1neolzr7f/dsh-edge-orchestrator) | 跨设备 Agent 编排系统（Go Coordinator / Worker、Cordis 插件与 Flutter 状态同步） |
-| grokbot-lite | [源码与发布](https://github.com/h1neolzr7f/grokbot-lite) | 让 Grok Bot 远程执行在无图形界面 Linux 服务器上运行，后台约 190 MB，一键安装 |
-| Nai学长工作室 | [当前 Windows 主线](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) | 本地图库与生成任务工作台；源码、文档和 Windows Release 在同一仓库维护 |
-| 丁真笔记本 | [桌面 / Android 源码与发布](https://github.com/h1neolzr7f/dingzhen-notebook) | 已完成试卷的采集、OCR、人工校对与复习；桌面截图使用合成回归数据 |
-| 理塘百宝箱 | [源码与说明](https://github.com/h1neolzr7f/litang-baibaoxiang) | 本地超分、自动打码与元数据清理工具（Windows / Android） |
-| Manga-NAI-GPT | [当前主线](https://github.com/h1neolzr7f/Manga-NAI-GPT) | 一个故事变成漫画：故事模式自动分镜、出图、嵌字成整章，另有换角色、改字幕、去字、分层；基于 Manga Editor Desu 的个人 fork，独立维护 |
-| manga-nai-editor | [实验线](https://github.com/h1neolzr7f/manga-nai-editor) | NAI V5 整页直出、原生中文气泡、分格局部重绘等实验；正式版本以 Manga-NAI-GPT 为准 |
-| Manga Editor Desu · NAI（历史 / NovelAI 线） | [历史仓](https://github.com/h1neolzr7f/Manga-Editor-Desu-NAI) | 上游 manga-editor-desu 的 NovelAI 改版与旧 Windows 发行；新功能优先在 Manga-NAI-GPT |
-| yizi | [源码](https://github.com/h1neolzr7f/yizi) | 针对已有漫画页面的本地中文编剧辅助工具，不生成新的页面图片 |
-| 樱夜·尸潮 | [玩家仓](https://github.com/h1neolzr7f/sakurayo-zombietide) · [开发仓](https://github.com/h1neolzr7f/sakurayo-v46-handoff) | 玩家仓提供下载与使用说明；开发仓保存代码基线和维护材料，两者不是两个独立游戏 |
-| 边缘图阁 GalleryEdge | [源码与发布](https://github.com/h1neolzr7f/GalleryEdge) | 作品索引 + 图形化运维面板；仓库只含合成演示数据 |
-| apk-reverse | [源码与技能集](https://github.com/h1neolzr7f/apk-reverse) | Android APK 逆向分析脚本、路径与合约门禁（778+ 自动化测试） |
-| 箱庭的镇魂曲 MV | [制作工程](https://github.com/h1neolzr7f/hakoniwa-requiem-mv) | Vocaloid 叙事绘本风 AI MV 工程（角色设定、关键帧、音轨与 Remotion 合成） |
-| 傅丽蝇梦（进行中） | [研究与仿真](https://github.com/h1neolzr7f/fuli-yingmeng-wip) | 果蝇连接组（MaleCNS-600b）游玩东方弹幕仿真研究 |
-| 国考真题与题库 | [真题汇编](https://github.com/h1neolzr7f/guokao-real-exams-2022-2026) · [分题型题库](https://github.com/h1neolzr7f/guokao-exam-bank) | 2022–2026 国考 15 卷行测 + 15 套申论汇编、核验报告与 6 大模块去重题库 |
-| astrbot-plugin-nai5-mutsumi | [源码](https://github.com/h1neolzr7f/astrbot-plugin-nai5-mutsumi) | AstrBot 插件：NAI5 出图 / 反推，需自备 AstrBot 与 NovelAI 令牌 |
-| 智慧工地识别 | [源码](https://github.com/h1neolzr7f/smart-site-safety) | YOLO / Streamlit 演示项目；样例推理与历史训练指标分开说明 |
-| 体育馆预约 | [源码](https://github.com/h1neolzr7f/campus-sport) | Spring Boot / Vue 课程工程；数据库和启动前置以项目 README 为准 |
-| 学生管理 | [源码](https://github.com/h1neolzr7f/student-manager) | Java Swing / JDBC 课程实验 |
+| grokbot-lite | [源码与 v0.4.0 发布](https://github.com/h1neolzr7f/grokbot-lite) | 无头 Linux Grok Bot：零 Electron 纯 Node 抽取（6.1–7.4 MB，-98.6% 磁盘）+ ~104 MB cgroup 抗长跑调优 + 78 项 Bats 测试 |
+| DSH Edge Orchestrator | [源码与基准](https://github.com/h1neolzr7f/dsh-edge-orchestrator) | 跨设备 Agent 编排系统（Go / Flutter / Cordis），3 节点 TLS Docker 编排、38 defs Schema 校验、10-node DAG 34.3k ops/s |
+| apk-reverse | [源码与技能集](https://github.com/h1neolzr7f/apk-reverse) | Android APK 逆向脚本集：统一 18 脚本 CLI 契约、4 大门禁与 809 项自动化测试（0 xfail） |
+| 边缘图阁 GalleryEdge | [源码与 v1.0.0](https://github.com/h1neolzr7f/GalleryEdge) | 作品索引 + 图形化运维面板（SQLite/Turso/CF Workers/Docker），211 pytest 全绿、FTS5 1,608 QPS |
+| Manga-NAI-GPT | [当前主线 v1.6.12](https://github.com/h1neolzr7f/Manga-NAI-GPT) | 一个故事变成漫画：自动分镜、出图、嵌字、换角色、分层，CJK 禁则换行 271k ops/s、Docker & CI |
+| manga-nai-editor | [实验线](https://github.com/h1neolzr7f/manga-nai-editor) | NAI V5 整页直出、原生中文气泡、分格局部重绘等前沿实验；正式发布以 `Manga-NAI-GPT` 为准 |
+| Nai学长工作室 | [当前主线 v1.5.2](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) | 本地 NovelAI 图库与批量任务工作台（FastAPI/React/Docker）；Android 独立端见 [NaiXueZhang-Phone](https://github.com/h1neolzr7f/NaiXueZhang-Phone) |
+| DSH Optimized Config | [v2.0.0 便携整包](https://github.com/h1neolzr7f/dsh-optimized-config) | DeepSeek Harness 零依赖全栈便携整包（内置 Node v24 + DSH + 6 插件 + 离线 MCP + 5 项 Bats 沙盒测试） |
+| DSH Go Custom | [定制打包与迁移](https://github.com/h1neolzr7f/dsh-go-custom) | DSH Go 定制构建工具链、预编译 APK（`v1.6.1-jiaren.3`）与跨版本无损用户数据迁移套件 |
+| 丁真笔记本 | [源码与 v1.3.4](https://github.com/h1neolzr7f/dingzhen-notebook) | 桌面 / Android 本地错题本（采集、PaddleOCR、人工校对、组卷，官方字段不可覆盖不变式） |
+| 理塘百宝箱 | [源码与 v2.4.4](https://github.com/h1neolzr7f/litang-baibaoxiang) | 本地超分、自动打码与跨平台无头 PNG 元数据清理 CLI（513.5 MiB/s，43 项单测） |
+| yizi | [源码与 v1.0.0](https://github.com/h1neolzr7f/yizi) | 已有漫画页面的本机中文编剧/对白回填工作台（832×1216 整页管线 314 ms/页，68 pytest） |
+| 樱夜·尸潮 | [玩家仓 v4.4.6](https://github.com/h1neolzr7f/sakurayo-zombietide) | 离线 Roguelite 射击游戏（HTML5 / Android），5 道离线 QA 门禁 + 零 Playwright Node VM 单测 |
+| 傅丽蝇梦 | [研究与仿真](https://github.com/h1neolzr7f/fuli-yingmeng-wip) | MaleCNS-600b 果蝇连接组打东方弹幕仿真（2,343 FPS）、独立 Pillow POV 渲染器、`FOCUS` 与性能门控 CMA |
+| 箱庭的镇魂曲 MV | [制作工程](https://github.com/h1neolzr7f/hakoniwa-requiem-mv) | Vocaloid 叙事绘本风 AI MV 工程（Remotion 合成 + 49 镜头/42 行逐字歌词一致性校验 CLI） |
+| 国考真题与题库 | [真题汇编](https://github.com/h1neolzr7f/guokao-real-exams-2022-2026) · [分类题库](https://github.com/h1neolzr7f/guokao-exam-bank) | 2022–2026 15 卷行测 + 15 套申论汇编、1,197 去重题库 + 零依赖离线单页 Web 刷题器/错题本导出 + CLI |
+| astrbot-plugin-nai5-mutsumi | [源码](https://github.com/h1neolzr7f/astrbot-plugin-nai5-mutsumi) | AstrBot 插件：NAI5 出图/反推/漫画分格反推 + SQLite 并发配额（33 项 pytest 全绿） |
+| 智慧工地识别 | [源码](https://github.com/h1neolzr7f/smart-site-safety) | 解耦 `safety_engine/` 规则引擎（13.2k poses/s）+ SQLite WAL 告警库 + YOLO 标注审计 CLI + Docker |
+| 体育馆预约 | [源码](https://github.com/h1neolzr7f/campus-sport) | Spring Boot + Vue 3 + 全栈 MySQL 8 Compose + 文件上传安全加固（10 单测）+ V1–V4 迁移 + 278 API 清单 |
+| 学生管理 | [源码](https://github.com/h1neolzr7f/student-manager) | Java Swing JTable + 实时搜索 + `--local` 零库 CSV + `--cli` 模式 + MySQL 8 Docker + 18 项单测 |
 
-## 手机端与版本保留线
+---
 
-| 仓库 | 状态 |
+## 三、已归档（Archived · 历史线与只读保留）
+
+| 仓库 | 归档原因 / 迁移入口 |
 | --- | --- |
-| [NaiXueZhang-Phone](https://github.com/h1neolzr7f/NaiXueZhang-Phone) | Android 独立版公开源码。支持范围、签名和构建验证以该仓库说明为准 |
-| [NaiXueZhang-Phone-APK](https://github.com/h1neolzr7f/NaiXueZhang-Phone-APK) | APK 下载入口，不是另一套源码或独立项目 |
-| [NaiXueZhang-Studio](https://github.com/h1neolzr7f/NaiXueZhang-Studio) | Windows v1.4 稳定保留线；新开发在 Upgrade 仓库 |
+| [NaiXueZhang-Studio](https://github.com/h1neolzr7f/NaiXueZhang-Studio) | v1.4 历史保留线；当前主线为 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
+| [NaiXueZhang-Studio-Dev](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Dev) | 历史开发快照；迁移至 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
+| [pixiv-nai-gallery-public](https://github.com/h1neolzr7f/pixiv-nai-gallery-public) | 早期公开快照；迁移至 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
+| [NaiXueZhang-Phone-APK](https://github.com/h1neolzr7f/NaiXueZhang-Phone-APK) | 临时 APK 下载说明占位仓；源码见 [NaiXueZhang-Phone](https://github.com/h1neolzr7f/NaiXueZhang-Phone) |
+| [Manga-Editor-Desu-NAI](https://github.com/h1neolzr7f/Manga-Editor-Desu-NAI) | 历史 NovelAI 改版线；当前主线为 [Manga-NAI-GPT](https://github.com/h1neolzr7f/Manga-NAI-GPT) |
+| [sakurayo-v46-handoff](https://github.com/h1neolzr7f/sakurayo-v46-handoff) | 樱夜·尸潮 v4.6 旧开发交接仓；玩家版见 [sakurayo-zombietide](https://github.com/h1neolzr7f/sakurayo-zombietide) |
+| 7 个上游只读收藏 Fork | `ARTEX` · `Novelai-harness` · `shuixian-prompts` · `HAST-SEC` · `BH-LOCRENASCI-ACT-EDIT` · `BH2017-LOCRENASCI` · `BH-NX-Ferculum`（均无个人提交，仅作只读归档保留） |
 
-## 已归档
+---
 
-| 仓库 | 迁移入口 |
-| --- | --- |
-| [NaiXueZhang-Studio-Dev](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Dev) | 历史开发快照；迁移到 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
-| [pixiv-nai-gallery-public](https://github.com/h1neolzr7f/pixiv-nai-gallery-public) | 早期公开快照；迁移到 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
+## 四、索引仓库
 
-## 形式化数学笔记与预印本（Lean 4）
+- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) — 42 篇 Lean 4 形式化数学成果总站与 Zenodo 合集。
+- [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio) — 公开代表项目与课程工程索引（含 STM32 智能鱼缸）。
+- [h1neolzr7f](https://github.com/h1neolzr7f/h1neolzr7f) — GitHub 个人主页仓库。
 
-与「理塘学术俱乐部（Litang Academic Club）」共同整理的 37 篇 Lean 4 形式化数学预印本采用「一题一仓」结构（每仓包含 Lean 4 源码、纯标准库 Python 复核脚本、一手查新报告、LaTeX 源码与 Zenodo 永久 DOI），全部归口汇总在总索引仓中，此处不逐一展开：
-
-| 仓库 | 说明 |
-| --- | --- |
-| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | 37 篇 Lean 4 形式化数学预印本总目录与 [GitHub Pages 在线检索页](https://h1neolzr7f.github.io/litang-academic-club/)（按学科分类，附全部 Zenodo DOI 与 BibTeX） |
-
-## 索引仓库
-
-- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) 汇总 37 篇 Lean 4 形式化数学预印本与对应 Zenodo 归档。
-- [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio) 汇总代表项目和课程工程。
-- [h1neolzr7f](https://github.com/h1neolzr7f/h1neolzr7f) 是 GitHub 个人主页仓库。
-
-私有开发底稿、草稿和内部网站不列在公开作品集中；原样 fork 的他人仓库（没有我自己的改动）也不列在这里。需要反馈时，请在对应的当前主线仓库提交可复现问题，并删除日志中的账号、令牌、私人图片和本机路径。
+> 私有开发底稿、实验草稿与内部服务不列入公开作品集。反馈问题请提交至对应活跃主线仓库，并确保移除个人账号、令牌与本机路径。
