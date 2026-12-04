@@ -26,8 +26,9 @@
 
 | 项目 | 入口 | 仓库分工与最新状态 |
 | --- | --- | --- |
-| GeoVec-Math-Flow (CPVF) | [源码与 16 条 Lean 4 定理](https://github.com/h1neolzr7f/geovec-math-flow) | 原生矢量空间建模与生成（Cauchy–Poisson 势能 / Varifold SRVF / 零自交曲线缩短流 / 离散 Hodge 分层），PyTorch+WebGL2+16 条 Lean 4.34.1 定理双轨全绿 CI |
+| GeoVec-Math-Flow (CPVF) | [源码与 16 条 Lean 4 定理](https://github.com/h1neolzr7f/geovec-math-flow) · [在线 WebGL2 实验室](https://h1neolzr7f.github.io/geovec-math-flow/) | 原生矢量空间建模与生成（Cauchy–Poisson 势能 / Varifold SRVF / 零自交曲线缩短流 / 离散 Hodge 分层），在线 60fps 无限缩放 WebGL2 交互实验室 + PyTorch & 16 条 Lean 4.34.1 定理双轨全绿 CI |
 | Verified C99 Kernels | [源码与 34 条 Lean 4 定理](https://github.com/h1neolzr7f/verified-c99-kernels) | 零依赖验证 C99 微算子库（纯核心 Lean 4.36.0 零 Mathlib 34 定理 + AST→C99 字节级生成校验 + ASan/UBSan + 614k 差分测试 + 2.7×–289× 实测加速） |
+| Linux Headless Guardian | [源码与零依赖自愈套件](https://github.com/h1neolzr7f/linux-headless-guardian) | 无头 Linux 24/7 高可用自愈工具包：双端口零信任反向隧道 SSRF 守门桥 + 纯 stdlib asyncio 代理自愈反应器 + IFB 对称 CAKE SQM / DSCP EF QoS + zstd zram & OOM 免疫（全绿 CI + ShellCheck） |
 | grokbot-lite | [源码与 v0.4.0 发布](https://github.com/h1neolzr7f/grokbot-lite) | 无头 Linux Grok Bot：零 Electron 纯 Node 抽取（6.1–7.4 MB，-98.6% 磁盘）+ ~104 MB cgroup 抗长跑调优 + 78 项 Bats 测试 |
 | DSH Edge Orchestrator | [源码与基准](https://github.com/h1neolzr7f/dsh-edge-orchestrator) | 跨设备 Agent 编排系统（Go / Flutter / Cordis），3 节点 TLS Docker 编排、38 defs Schema 校验、10-node DAG 34.3k ops/s |
 | 边缘图阁 GalleryEdge | [源码与 v1.0.0](https://github.com/h1neolzr7f/GalleryEdge) | 作品索引 + 图形化运维面板（SQLite/Turso/CF Workers/Docker），211 pytest 全绿、FTS5 1,608 QPS |
