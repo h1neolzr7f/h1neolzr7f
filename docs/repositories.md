@@ -27,7 +27,6 @@
 | --- | --- | --- |
 | grokbot-lite | [源码与 v0.4.0 发布](https://github.com/h1neolzr7f/grokbot-lite) | 无头 Linux Grok Bot：零 Electron 纯 Node 抽取（6.1–7.4 MB，-98.6% 磁盘）+ ~104 MB cgroup 抗长跑调优 + 78 项 Bats 测试 |
 | DSH Edge Orchestrator | [源码与基准](https://github.com/h1neolzr7f/dsh-edge-orchestrator) | 跨设备 Agent 编排系统（Go / Flutter / Cordis），3 节点 TLS Docker 编排、38 defs Schema 校验、10-node DAG 34.3k ops/s |
-| apk-reverse | [源码与技能集](https://github.com/h1neolzr7f/apk-reverse) | Android APK 逆向脚本集：统一 18 脚本 CLI 契约、4 大门禁与 809 项自动化测试（0 xfail） |
 | 边缘图阁 GalleryEdge | [源码与 v1.0.0](https://github.com/h1neolzr7f/GalleryEdge) | 作品索引 + 图形化运维面板（SQLite/Turso/CF Workers/Docker），211 pytest 全绿、FTS5 1,608 QPS |
 | Manga-NAI-GPT | [当前主线 v1.6.12](https://github.com/h1neolzr7f/Manga-NAI-GPT) | 一个故事变成漫画：自动分镜、出图、嵌字、换角色、分层，CJK 禁则换行 271k ops/s、Docker & CI |
 | manga-nai-editor | [实验线](https://github.com/h1neolzr7f/manga-nai-editor) | NAI V5 整页直出、原生中文气泡、分格局部重绘等前沿实验；正式发布以 `Manga-NAI-GPT` 为准 |
@@ -48,7 +47,17 @@
 
 ---
 
-## 三、已归档（Archived · 历史线与只读保留）
+## 三、社区接力维护的第三方开源镜像
+
+以下项目原作者为第三方社区成员，因历史仓下架/迁移且已有外部用户收藏与 Fork，本账号保持同步上游并持续做兼容/工程补丁维护，**不列作个人原创代表作**：
+
+| 仓库 | 上游出处与维护说明 |
+| --- | --- |
+| [apk-reverse](https://github.com/h1neolzr7f/apk-reverse) | 原作 `newliver666/apk-reverse`（现上游主仓 [`codeberg.org/reverse-skill-lab/apk-reverse`](https://codeberg.org/reverse-skill-lab/apk-reverse)，作者 `inliver233` / `dabao1955`）；本仓保持同步上游最新提交（含 Claude Code / Codex 插件与 IL2CPP/Unity 扩展）并叠加统一 CLI 契约增强补丁 |
+
+---
+
+## 四、已归档（Archived · 历史线与只读保留）
 
 | 仓库 | 归档原因 / 迁移入口 |
 | --- | --- |
@@ -62,7 +71,7 @@
 
 ---
 
-## 四、索引仓库
+## 五、索引仓库
 
 - [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) — 42 篇 Lean 4 形式化数学成果总站与 Zenodo 合集。
 - [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio) — 公开代表项目与课程工程索引（含 STM32 智能鱼缸）。
