@@ -26,7 +26,9 @@
 | 樱夜·尸潮 | [玩家仓 v4.4.6](https://github.com/h1neolzr7f/sakurayo-zombietide) | 离线 Roguelite 射击游戏（HTML5 / Android），5 道离线 QA 门禁 + 零 Playwright Node VM 单测 |
 | 傅丽蝇梦 | [研究与仿真](https://github.com/h1neolzr7f/fuli-yingmeng-wip) | MaleCNS-600b 果蝇连接组打东方弹幕仿真（2,343 FPS）、独立 Pillow POV 渲染器、`FOCUS` 与性能门控 CMA |
 | 箱庭的镇魂曲 MV | [制作工程](https://github.com/h1neolzr7f/hakoniwa-requiem-mv) | Vocaloid 叙事绘本风 AI MV 工程（Remotion 合成 + 49 镜头/42 行逐字歌词一致性校验 CLI） |
-| 国考真题与题库 | [真题汇编](https://github.com/h1neolzr7f/guokao-real-exams-2022-2026) · [分类题库](https://github.com/h1neolzr7f/guokao-exam-bank) | 2022–2026 15 卷行测 + 15 套申论汇编、1,197 去重题库 + 零依赖离线单页 Web 刷题器/错题本导出 + CLI |
+| Qwen4 PostTrain Suite | [源码与评测套件](https://github.com/h1neolzr7f/Qwen4-35B-A3B-PostTrain-Suite) · [HuggingFace](https://huggingface.co/master-is-six) | 消费级显卡 Qwen4/Qwen3.5 MoE GGUF 量化分级、Engram/PLE CPU Offload 与 94 任务 Visual/ComputerUse 评测套件（HF 累计 98k+ 下载） |
+| VeriC-Systems | [源码](https://github.com/h1neolzr7f/veric-systems) | 单头文件 C99+AVX2/BMI2 系统论文实现与 ASan/UBSan + Lean 4.36 实验 |
+| FlowTurbo / SafeFlow | [源码](https://github.com/h1neolzr7f/flowturbo-safeflow) | 扩散模型无训练采样加速与安全采样 ComfyUI 节点实验 |
 | astrbot-plugin-nai5-mutsumi | [源码](https://github.com/h1neolzr7f/astrbot-plugin-nai5-mutsumi) | AstrBot 插件：NAI5 出图/反推/漫画分格反推 + SQLite 并发配额（33 项 pytest 全绿） |
 | 智慧工地识别 | [源码](https://github.com/h1neolzr7f/smart-site-safety) | 解耦 `safety_engine/` 规则引擎（13.2k poses/s）+ SQLite WAL 告警库 + YOLO 标注审计 CLI + Docker |
 | 体育馆预约 | [源码](https://github.com/h1neolzr7f/campus-sport) | Spring Boot + Vue 3 + 全栈 MySQL 8 Compose + 文件上传安全加固（10 单测）+ V1–V4 迁移 + 278 API 清单 |
@@ -62,23 +64,15 @@
 
 ---
 
-## 四、已归档（Archived · 历史线与只读保留）
+## 四、上游只读收藏 Fork（保留未删）
 
-| 仓库 | 归档原因 / 迁移入口 |
-| --- | --- |
-| [NaiXueZhang-Studio](https://github.com/h1neolzr7f/NaiXueZhang-Studio) | v1.4 历史保留线；当前主线为 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
-| [NaiXueZhang-Studio-Dev](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Dev) | 历史开发快照；迁移至 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
-| [pixiv-nai-gallery-public](https://github.com/h1neolzr7f/pixiv-nai-gallery-public) | 早期公开快照；迁移至 [NaiXueZhang-Studio-Upgrade](https://github.com/h1neolzr7f/NaiXueZhang-Studio-Upgrade) |
-| [NaiXueZhang-Phone-APK](https://github.com/h1neolzr7f/NaiXueZhang-Phone-APK) | 临时 APK 下载说明占位仓；源码见 [NaiXueZhang-Phone](https://github.com/h1neolzr7f/NaiXueZhang-Phone) |
-| [Manga-Editor-Desu-NAI](https://github.com/h1neolzr7f/Manga-Editor-Desu-NAI) | 历史 NovelAI 改版线；当前主线为 [Manga-NAI-GPT](https://github.com/h1neolzr7f/Manga-NAI-GPT) |
-| [sakurayo-v46-handoff](https://github.com/h1neolzr7f/sakurayo-v46-handoff) | 樱夜·尸潮 v4.6 旧开发交接仓；玩家版见 [sakurayo-zombietide](https://github.com/h1neolzr7f/sakurayo-zombietide) |
-| 7 个上游只读收藏 Fork | `ARTEX` · `Novelai-harness` · `shuixian-prompts` · `HAST-SEC` · `BH-LOCRENASCI-ACT-EDIT` · `BH2017-LOCRENASCI` · `BH-NX-Ferculum`（均无个人提交，仅作只读归档保留） |
+- `ARTEX` · `Novelai-harness` · `shuixian-prompts` · `HAST-SEC` · `BH-LOCRENASCI-ACT-EDIT` · `BH2017-LOCRENASCI` · `BH-NX-Ferculum`（均无个人提交，仅作只读收藏保留；早期个人历史版本线已转为私密归档）
 
 ---
 
 ## 五、索引仓库
 
 - [lean-harness-audit](https://github.com/h1neolzr7f/lean-harness-audit) — AI 形式化验证 Harness 开源审计层与遥测看板。
-- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) — 43 仓 Lean 4 自动化产出总站与 Zenodo 合集。
+- [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) — 43 篇 Lean 4 自动化产出单一归档总仓（`papers/`）与 Zenodo 合集。
 - [dev-portfolio](https://github.com/h1neolzr7f/dev-portfolio) — 公开代表项目与课程工程索引（含 STM32 智能鱼缸）。
 - [h1neolzr7f](https://github.com/h1neolzr7f/h1neolzr7f) — GitHub 个人主页仓库。
