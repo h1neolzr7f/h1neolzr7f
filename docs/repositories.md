@@ -34,20 +34,20 @@
 
 ---
 
-## 二、AI 形式化验证 Harness 压测产出（Lean 4 + Mathlib · 43 仓）
+## 二、AI 形式化验证 Harness 压测产出（Lean 4 + Mathlib · 43 篇，统一归入 Monorepo）
 
-> 以下仓库均由本人自研闭源多 Agent Lean 4 Harness 协作生成，作为自动化形式化验证流水线与反作弊审计（[`lean-harness-audit`](https://github.com/h1neolzr7f/lean-harness-audit)）的批量压测产出；仅主张通过 Lean 4 + Rust `nanoda_bin` 机械核验与公网 CI，未经传统数学期刊同行评审。
+> 以下 43 篇项目均由本人自研闭源多 Agent Lean 4 Harness 协作生成，源码已统一合并至公开总仓 [`litang-academic-club/papers/`](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers) 以便集中维护与检索；作为自动化形式化验证流水线与反作弊审计（[`lean-harness-audit`](https://github.com/h1neolzr7f/lean-harness-audit)）的批量压测产出，仅主张通过 Lean 4 + Rust `nanoda_bin` 机械核验与公网 CI，未经传统数学期刊同行评审。
 
-| 仓库 | 验证方式 | 说明 |
+| 仓库 / 目录 | 验证方式 | 说明 |
 | --- | :-: | --- |
-| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | **总索引（43 仓）** | 43 仓 Lean 4 自动化产出总目录、[GitHub Pages 检索页](https://h1neolzr7f.github.io/litang-academic-club/)、`llms.txt`、`papers.json` 与全量 CI |
-| [sharp-ball-l1-cotype-lean](https://github.com/h1neolzr7f/sharp-ball-l1-cotype-lean) | 双内核 + CI | `v1.1.0` 9 条纯 Mathlib 陈述：$\varphi_2$ 变分最优性、Ball 扩张上界与连续 $L_1$ Markov cotype 2（6,601L） |
-| [quantum-mass-gap-locality-lean](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean) | 双内核 + CI | 5 条纯 Mathlib 陈述：任意图 Lieb–Robinson、实高斯 Hastings 指数聚类、LSM / Affleck–Lieb、周期 AKLT 唯一性（7,370L） |
-| [haldane-aklt-spectral-gap-lean](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean) | 双内核 + CI | 周期自旋-1 AKLT 一致谱间隙（$\ge 1/6$）、Knabe $m=3$、有限维 Trotter 正定性与 Haldane 自举（5,624L） |
-| [hilbert-l1-lipschitz-extension-lean](https://github.com/h1neolzr7f/hilbert-l1-lipschitz-extension-lean) | 双内核 + CI | Ball (1992) Hilbert→$\ell_1/L_1$ 扩张显式上界与连续 $L_1(\Omega,\mu)$ 非可逆 Markov cotype 2（4,050L） |
-| [lang-plaut-doubling-hilbert-lean](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean) | 双内核 + CI | 有限网格望远镜 Lang–Plaut (2001) 反例（2,484）与无穷维实 Hilbert 空间紧致反例（3,853L） |
-| [l1-markov-cotype-two-lean](https://github.com/h1neolzr7f/l1-markov-cotype-two-lean) | 双内核 + CI | $\ell_1$ 度量 Markov cotype 2（任意指标集与非可逆平稳链，4,768L） |
-| 其余 37 仓 OMA 基准独立仓 | Lean 4.33.1 CI | 针对 `lefttosolve2/open-math-agents` 冻结声明的 37 仓批量产出，全配公网 CI 与 `DEVIATIONS.md` |
+| [litang-academic-club](https://github.com/h1neolzr7f/litang-academic-club) | **总仓与索引（43 篇）** | 43 篇 Lean 4 自动化产出单一总仓（`papers/`）、[GitHub Pages 检索页](https://h1neolzr7f.github.io/litang-academic-club/)、`llms.txt`、`papers.json` 与全量 CI |
+| [papers/sharp-ball-l1-cotype-lean](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers/sharp-ball-l1-cotype-lean) | 双内核 + CI | `v1.1.0` 9 条纯 Mathlib 陈述：$\varphi_2$ 变分最优性、Ball 扩张上界与连续 $L_1$ Markov cotype 2（6,601L） |
+| [papers/quantum-mass-gap-locality-lean](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers/quantum-mass-gap-locality-lean) | 双内核 + CI | 5 条纯 Mathlib 陈述：任意图 Lieb–Robinson、实高斯 Hastings 指数聚类、LSM / Affleck–Lieb、周期 AKLT 唯一性（7,370L） |
+| [papers/haldane-aklt-spectral-gap-lean](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers/haldane-aklt-spectral-gap-lean) | 双内核 + CI | 周期自旋-1 AKLT 一致谱间隙（$\ge 1/6$）、Knabe $m=3$、有限维 Trotter 正定性与 Haldane 自举（5,624L） |
+| [papers/hilbert-l1-lipschitz-extension-lean](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers/hilbert-l1-lipschitz-extension-lean) | 双内核 + CI | Ball (1992) Hilbert→$\ell_1/L_1$ 扩张显式上界与连续 $L_1(\Omega,\mu)$ 非可逆 Markov cotype 2（4,050L） |
+| [papers/lang-plaut-doubling-hilbert-lean](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers/lang-plaut-doubling-hilbert-lean) | 双内核 + CI | 有限网格望远镜 Lang–Plaut (2001) 反例（2,484）与无穷维实 Hilbert 空间紧致反例（3,853L） |
+| [papers/l1-markov-cotype-two-lean](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers/l1-markov-cotype-two-lean) | 双内核 + CI | $\ell_1$ 度量 Markov cotype 2（任意指标集与非可逆平稳链，4,768L） |
+| 其余 37 篇 OMA 基准项目（[`papers/`](https://github.com/h1neolzr7f/litang-academic-club/tree/main/papers)） | Lean 4.33.1 CI | 针对 `lefttosolve2/open-math-agents` 冻结声明的 37 篇批量产出，全配公网 CI 与 `DEVIATIONS.md` |
 | [open-math-agents](https://github.com/h1neolzr7f/open-math-agents) | 上游 PR Fork | 保持活跃以支撑提交至 `lefttosolve2/open-math-agents` 的公开 PR 溯源 |
 
 ---
