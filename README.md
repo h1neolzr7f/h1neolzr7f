@@ -1,5 +1,9 @@
 ### 你好，我是 h1neolzr7f（litangking） 👋
 
+**[魔搭 AI 公开赛 2027 · 实验记录](https://github.com/h1neolzr7f/h1neolzr7f/blob/main/AIHT2027.md)**　主选 6.3 · Qwen3.5-4B 与 Lean 4 证明验证　｜　备选 7.3 · MiniCPM5 专家缓存与预取
+
+[Lean 验证工具](https://github.com/h1neolzr7f/lean-harness-audit) · [Sharp Ball 证明源码](https://github.com/h1neolzr7f/litang-academic-club/blob/main/papers/sharp-ball-l1-cotype-lean/Solution.lean) · [审计报告](https://github.com/h1neolzr7f/litang-academic-club/blob/main/papers/sharp-ball-l1-cotype-lean/reports/AUDIT.md)
+
 **AI Agent 工具链、本地大模型部署与系统工程开发者**：主要做跨设备 AI Agent 编排、MCP/插件工作流、本地优先创作工具与消费级显卡大模型量化部署，同时用自研的自动化 Lean 4 验证 Harness 对大模型进行防幻觉与双内核机械验收压测。
 <br><sub>AI Agent tooling, local-first LLM deployment &amp; systems builder — crafting multi-device agent workflows, lightweight Linux infrastructure, and reproducible verification pipelines.</sub>
 
